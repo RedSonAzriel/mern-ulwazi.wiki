@@ -6,7 +6,7 @@
 ***
 ## Ulwazi is a information website that is intended to let users explore the continent of Africa with a focus on three(3) categories...
 
-### A. Economic Data for each of the 54 countries.
+### A. Economic Data
 ### B. Population Data
 ### C. Language Data
 
